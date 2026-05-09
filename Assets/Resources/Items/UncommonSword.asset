@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f8f600f3c25bb741a8305564774ecd5, type: 3}
+  m_Name: UncommonSword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Steel Sword
+  icon: {fileID: 21300000, guid: df03df8a565fbd6448764b629019e577, type: 3}
+  description: 
+  itemType: 0
+  tier: 2
+  defenseRange:
+    min: 0
+    max: 0
+  healthRange:
+    min: 0
+    max: 0
+  attackRange:
+    min: 12
+    max: 18
+  staminaRange:
+    min: 3
+    max: 6
+  speedRange:
+    min: 0
+    max: 0
